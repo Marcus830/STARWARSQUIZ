@@ -1,0 +1,44 @@
+.card {
+    width: 100%;
+    max-width: 500px;
+    background: #aab4cd;
+    border-radius: 12px;
+    padding: 1.75rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    margin: auto;
+    margin-top: 5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+#question-text {
+    font-size: 1.15rem;
+    padding: 1rem 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+.answer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.answer-list li {
+    background: #d4d9e6;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+.answer-list li:hover {
+    background: #b0b7d9;
+}
+.answer-list li.selected {
+    background: #8a94b8;
+    color: white;
+}
